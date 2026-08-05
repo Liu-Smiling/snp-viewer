@@ -1,0 +1,12 @@
+PyQt5
+scikit-rf
+matplotlib
+numpy
+polars       # 表格数据处理（Rust 引擎，快于 pandas），配合 fastexcel
+fastexcel    # Excel 解析（Rust calamine 引擎，速度快），配合 pyarrow
+pyarrow
+py7zr        # 7z 压缩包检索/解压
+rarfile      # rar 压缩包检索（解压需系统装 UnRAR 或 7-Zip）
+xlsxwriter   # scripts/selftest.py 生成测试 Excel 用
+nuitka       # 打包 exe（scripts/build_nuitka.py，standalone 模式启动快）
+zstandard    # Nuitka 压缩支持

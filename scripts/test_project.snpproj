@@ -1,0 +1,325 @@
+{
+  "app": "snp-viewer",
+  "version": 1,
+  "files": [
+    "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+    "D:\\KimiProject\\Project_C\\demo_data\\filter_b.s2p",
+    "D:\\KimiProject\\Project_C\\demo_data\\lna.s2p",
+    "D:\\KimiProject\\Project_C\\demo_data\\dut_4port.s4p",
+    "D:\\KimiProject\\Project_C\\demo_data\\dut_5port.s5p"
+  ],
+  "aliases": {
+    "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p": "renamed_a"
+  },
+  "current_tab": 5,
+  "tabs": [
+    {
+      "plot_type": "mag",
+      "legend_on": true,
+      "scatter": true,
+      "decimate": true,
+      "custom_title": "滤波器对比",
+      "custom_xlabel": "频率 (GHz)",
+      "custom_ylabel": "增益 (dB)",
+      "freq_unit": "MHz",
+      "grid_step_x": 2000.0,
+      "grid_step_y": 25,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S21",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_b.s2p",
+          "param": "S21",
+          "color": "#d83b01",
+          "visible": true,
+          "name": "自定义B",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\lna.s2p",
+          "param": "S21",
+          "color": "#107c10",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S11",
+          "color": "#881798",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_4port.s4p",
+          "param": "S21",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_5port.s5p",
+          "param": "S21",
+          "color": "#d83b01",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        }
+      ],
+      "markers": [
+        {
+          "trace": 0,
+          "x": 4003.125,
+          "y": -5.890495901660183e-05
+        },
+        {
+          "trace": 0,
+          "x": 6496.875,
+          "y": -37.604984746841495
+        }
+      ],
+      "const_lines": [
+        {
+          "axis": "y",
+          "value": -3.0
+        },
+        {
+          "axis": "x",
+          "value": 5000.0
+        }
+      ],
+      "title_override": "",
+      "color": "#d13438"
+    },
+    {
+      "plot_type": "gd",
+      "legend_on": true,
+      "scatter": false,
+      "decimate": false,
+      "custom_title": "",
+      "custom_xlabel": "",
+      "custom_ylabel": "",
+      "freq_unit": "GHz",
+      "grid_step_x": null,
+      "grid_step_y": null,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S21",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_b.s2p",
+          "param": "S21",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        }
+      ],
+      "markers": [],
+      "const_lines": [],
+      "title_override": "",
+      "color": "#00b7c3"
+    },
+    {
+      "plot_type": "tdr",
+      "legend_on": true,
+      "scatter": false,
+      "decimate": false,
+      "custom_title": "",
+      "custom_xlabel": "",
+      "custom_ylabel": "",
+      "freq_unit": "GHz",
+      "grid_step_x": null,
+      "grid_step_y": null,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S11",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\lna.s2p",
+          "param": "S11",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        }
+      ],
+      "markers": [],
+      "const_lines": [],
+      "title_override": "",
+      "color": "#038387"
+    },
+    {
+      "plot_type": "smith",
+      "legend_on": true,
+      "scatter": false,
+      "decimate": false,
+      "custom_title": "",
+      "custom_xlabel": "",
+      "custom_ylabel": "",
+      "freq_unit": "GHz",
+      "grid_step_x": null,
+      "grid_step_y": null,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S11",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_b.s2p",
+          "param": "S11",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        }
+      ],
+      "markers": [],
+      "const_lines": [],
+      "title_override": "",
+      "color": "#d83b01"
+    },
+    {
+      "plot_type": "swr",
+      "legend_on": true,
+      "scatter": false,
+      "decimate": false,
+      "custom_title": "",
+      "custom_xlabel": "",
+      "custom_ylabel": "",
+      "freq_unit": "GHz",
+      "grid_step_x": null,
+      "grid_step_y": null,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_4port.s4p",
+          "param": "S11",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_4port.s4p",
+          "param": "S21",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_4port.s4p",
+          "param": "S31",
+          "color": "#0067c0",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        }
+      ],
+      "markers": [],
+      "const_lines": [],
+      "title_override": "",
+      "color": "#0067c0"
+    },
+    {
+      "plot_type": "swr",
+      "legend_on": true,
+      "scatter": false,
+      "decimate": true,
+      "custom_title": "",
+      "custom_xlabel": "",
+      "custom_ylabel": "",
+      "freq_unit": "GHz",
+      "grid_step_x": null,
+      "grid_step_y": null,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S21",
+          "color": "#107c10",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_b.s2p",
+          "param": "S21",
+          "color": "#881798",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\lna.s2p",
+          "param": "S21",
+          "color": "#ca5010",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_4port.s4p",
+          "param": "S21",
+          "color": "#038387",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\dut_5port.s5p",
+          "param": "S21",
+          "color": "#c30052",
+          "visible": true,
+          "name": "",
+          "tooltip": "",
+          "style": "-"
+        }
+      ],
+      "markers": [],
+      "const_lines": [],
+      "title_override": "S21",
+      "color": "#d13438"
+    }
+  ]
+}

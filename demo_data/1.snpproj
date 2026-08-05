@@ -1,0 +1,60 @@
+{
+  "app": "snp-viewer",
+  "version": 1,
+  "files": [
+    "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p"
+  ],
+  "current_tab": 1,
+  "tabs": [
+    {
+      "plot_type": "mag",
+      "legend_on": true,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S21",
+          "color": "#0067c0",
+          "visible": true
+        },
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S22",
+          "color": "#d83b01",
+          "visible": true
+        }
+      ],
+      "markers": [],
+      "const_lines": []
+    },
+    {
+      "plot_type": "mag",
+      "legend_on": true,
+      "traces": [
+        {
+          "file": "D:\\KimiProject\\Project_C\\demo_data\\filter_a.s2p",
+          "param": "S22",
+          "color": "#107c10",
+          "visible": true
+        }
+      ],
+      "markers": [
+        {
+          "trace": 0,
+          "x": 3409375000.0,
+          "y": -20.05951518384841
+        },
+        {
+          "trace": 0,
+          "x": 4490000000.0,
+          "y": -22.987367762398865
+        },
+        {
+          "trace": 0,
+          "x": 2910625000.0,
+          "y": -11.72874435613922
+        }
+      ],
+      "const_lines": []
+    }
+  ]
+}
